@@ -147,8 +147,16 @@
                                 <tr>
                                     <td>{{ $order->address->address_1 }}</td>
                                     <td>{{ $order->address->address_2 }}</td>
-                                    <td>{{ $order->address->city->name }}</td>
-                                    <td>{{ $order->address->province->name }}</td>
+                                    <td>
+                                        @if(isset($order->address->city))
+                                            {{ $order->address->city->name }}
+                                        @endif
+                                    </td>
+                                    <td>
+                                        @if(isset($order->address->province))
+                                            {{ $order->address->province->name }}
+                                        @endif
+                                    </td>
                                     <td>{{ $order->address->zip }}</td>
                                 </tr>
                                 </tbody>
@@ -159,7 +167,10 @@
             </div>
             <!-- /.box -->
             <div class="box-footer">
-                <a href="{{ route('admin.orders.index') }}" class="btn btn-default">Back</a>
+                <div class="btn-group">
+                    <a href="{{ route('admin.orders.index') }}" class="btn btn-default">Back</a>
+                    @if($user->hasPermission('update-order'))<a href="{{ route('admin.orders.edit', $order->id) }}" class="btn btn-primary">Edit</a>@endif
+                </div>
             </div>
         @endif
 
