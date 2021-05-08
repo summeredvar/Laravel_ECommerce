@@ -1,25 +1,45 @@
-[![Build Status](https://travis-ci.org/Laracommerce/laracom.svg?branch=master)](https://travis-ci.org/Laracommerce/laracom)
+[![Build Status](https://travis-ci.org/jsdecena/laracom.svg?branch=master)](https://travis-ci.org/jsdecena/laracom)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/Laracommerce/laracom/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/Laracommerce/laracom/?branch=master)
 [![Code Intelligence Status](https://scrutinizer-ci.com/g/Laracommerce/laracom/badges/code-intelligence.svg?b=master)](https://scrutinizer-ci.com/code-intelligence)
-[![Test Coverage](https://img.shields.io/codecov/c/github/Laracommerce/laracom/master.svg)](https://codecov.io/github/Laracommerce/laracom?branch=master)
-[![Fork Status](https://img.shields.io/github/forks/Laracommerce/laracom.svg)](https://github.com/Laracommerce/laracom)
-[![Star Status](https://img.shields.io/github/stars/Laracommerce/laracom.svg)](https://github.com/Laracommerce/laracom)
+[![codecov](https://codecov.io/gh/jsdecena/laracom/branch/master/graph/badge.svg)](https://codecov.io/gh/jsdecena/laracom)
+[![Fork Status](https://img.shields.io/github/forks/jsdecena/laracom.svg)](https://github.com/jsdecena/laracom)
+[![Star Status](https://img.shields.io/github/stars/jsdecena/laracom.svg)](https://github.com/jsdecena/laracom)
 [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/larac0m/Lobby)
 [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2FLaracommerce%2Flaracom.svg?type=shield)](https://app.fossa.io/projects/git%2Bgithub.com%2FLaracommerce%2Flaracom?ref=badge_shield)
 
 # Laravel FREE E-Commerce Software
 
-- See full [documentation](https://shop.laracom.net/docs)
+Features Provided
+- Products
+- Cart
+- Checkout
+- Categories
+- Customers
+- Orders
+- Payment
+- Couriers
+- Employees
 
-# Setup
-* `composer install`
-* `php artisan migrate --seed`
-* `npm install`
-* `npm run dev`
-* `php artisan storage:link`
+- To view more details of the features 
+See full [documentation](https://shop.laracom.net/docs)
+
+# Simplified DOCKER setup
+
+- RENAME `project/.env.example` to `.env`
+- RUN `docker-compose up -d`
+- RUN `docker exec -it app bash`, then inside the container:
+    - `composer install`
+    - `php artisan migrate --seed`
+    - `chmod -R 777 storage bootstrap/cache`
+- RUN `npm install && npm run prod` OR if you are still doing development
+- RUN `npm install && npm run dev`
+- OPEN [http://localhost:8000](http://localhost:8000)
+
+# Author
+
+[Jeff Simons Decena](https://jsdecena.me)
 
 # Contributors
-[Jeff Simons Decena](https://jsdecena.me) - Author
 
 [Contributors](https://github.com/Laracommerce/laracom/graphs/contributors)
 
